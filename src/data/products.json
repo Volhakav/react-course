@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Headphones",
+    "price": 79.99,
+    "description": "Lightweight over-ear wireless headphones with up to 30 hours of battery life and built-in microphone.",
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80"
+  },
+  {
+    "id": 2,
+    "title": "Mechanical Keyboard",
+    "price": 94.5,
+    "description": "Compact 75% mechanical keyboard with tactile switches and detachable USB-C cable.",
+    "category": "electronics",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&q=80"
+  },
+  {
+    "id": 3,
+    "title": "Canvas Backpack",
+    "price": 49.0,
+    "description": "Everyday water-resistant canvas backpack with padded laptop compartment for up to 16-inch devices.",
+    "category": "accessories",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80"
+  },
+  {
+    "id": 4,
+    "title": "Minimalist Wristwatch",
+    "price": 120.0,
+    "description": "Clean analog wristwatch with stainless steel case and interchangeable leather strap.",
+    "category": "accessories",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80"
+  },
+  {
+    "id": 5,
+    "title": "Ceramic Coffee Mug",
+    "price": 16.5,
+    "description": "Matte stoneware mug (350 ml) suitable for dishwasher and microwave use.",
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=600&q=80"
+  },
+  {
+    "id": 6,
+    "title": "Desk Lamp",
+    "price": 42.0,
+    "description": "Adjustable LED desk lamp with three brightness levels and warm/cool light modes.",
+    "category": "home",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&q=80"
+  }
+]

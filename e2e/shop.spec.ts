@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 
 async function clearCartStorage(page: Page) {
-  await page.goto('/');
+  await page.goto('./');
   await page.evaluate(() => localStorage.clear());
   await page.reload();
 }

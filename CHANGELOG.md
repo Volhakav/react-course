@@ -10,4 +10,6 @@
   - _Unit & component tests (Vitest + RTL):_ cover `useCartStore` (including selector reference stability for `selectCartItemsList` and `localStorage` persistence), `useProductsStore`, `ThemeContext` (`data-theme` updates via `useEffect`), `CatalogPage`, `CartSummary`, and `CartPage` (coverage: 95% statements / 95.29% lines).
   - _E2E tests (Playwright):_ `e2e/shop.spec.ts` runs against the built app and covers adding to cart, changing quantity (down to removal), cart persistence across route navigation and page reloads, and theme toggling.
 
+- **Vite `base` path:** Fixed `base: '/react-course/'` in `vite.config.ts` — ensures built JS/CSS assets resolve correctly on GitHub Pages under the `/react-course/` subpath, matching `BrowserRouter`'s `basename={import.meta.env.BASE_URL}`.
+
 > **2026-12-27 — Note:** `CHANGELOG.md` was again edited directly by the student (new entries added; the earlier note about direct edits is no longer in the file).
